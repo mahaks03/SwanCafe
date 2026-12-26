@@ -1,0 +1,263 @@
+/* Responsive layout */
+@media (max-width: 1100px) {
+    .header {
+        padding: 0 5%;
+    }
+
+    .nav-left {
+        gap: 16px;
+    }
+
+    .nav-right {
+        gap: 8px;
+    }
+
+    .call-btn,
+    .reservation-btn {
+        padding: 10px 14px;
+    }
+
+    .story {
+        padding: 55px 5%;
+        gap: 35px;
+    }
+
+    .story-content h1 {
+        font-size: 44px;
+        margin-bottom: 55px;
+    }
+
+    .about_section2 {
+        padding: 60px 5%;
+        gap: 40px;
+    }
+
+    .card,
+    .menu_img {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px;
+    }
+}
+
+@media (max-width: 768px) {
+    .top-bar {
+        height: auto;
+        min-height: 36px;
+        padding: 8px 15px;
+        font-size: 15px;
+        text-align: center;
+    }
+
+    .header {
+        height: auto;
+        min-height: 105px;
+        padding: 18px 5%;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px 28px;
+    }
+
+    .logo {
+        order: -1;
+        width: 100%;
+        text-align: center;
+        font-size: 34px;
+    }
+
+    .nav-left,
+    .nav-right {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .nav-left a {
+        font-size: 15px;
+    }
+
+    .hero {
+        height: clamp(280px, 60vw, 480px);
+    }
+
+    .story,
+    .testimonial,
+    .about_section2,
+    .contact-section {
+        flex-direction: column;
+    }
+
+    .story {
+        min-height: 0;
+        padding: 48px 7%;
+    }
+
+    .story video,
+    .story-content,
+    .testimonial-image,
+    .review-box,
+    .about_video,
+    .about_content {
+        width: 100%;
+    }
+
+    .story-content h1 {
+        margin: 0 0 28px;
+        font-size: clamp(34px, 8vw, 44px);
+    }
+
+    .story-content p,
+    .about_content p {
+        font-size: 17px;
+    }
+
+    .features {
+        flex-wrap: wrap;
+    }
+
+    .feature-box {
+        min-width: calc(50% - 13px);
+        height: 70px;
+        font-size: 16px;
+    }
+
+    .testimonial-section {
+        padding: 42px 7%;
+    }
+
+    .testimonial-section h2,
+    .reviews h2 {
+        font-size: clamp(30px, 7vw, 42px);
+    }
+
+    .testimonial-image {
+        height: 380px;
+    }
+
+    .about_main {
+        max-height: none;
+    }
+
+    .about_Banner img {
+        height: 380px;
+        object-fit: cover;
+    }
+
+    .about_section2 {
+        padding: 45px 7%;
+    }
+
+    .about_video video {
+        height: 380px;
+    }
+
+    .menu_img {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .contact-section {
+        width: 86%;
+        margin: 35px auto;
+        gap: 25px;
+    }
+
+    .footer-container {
+        padding: 0 7% 38px;
+    }
+}
+
+@media (max-width: 480px) {
+    .header {
+        gap: 14px;
+    }
+
+    .nav-left {
+        width: 100%;
+        justify-content: space-between;
+        gap: 8px;
+    }
+
+    .nav-right {
+        width: 100%;
+    }
+
+    .call-btn,
+    .reservation-btn {
+        flex: 1;
+        padding: 11px 8px;
+        font-size: 14px;
+    }
+
+    .hero {
+        height: 270px;
+    }
+
+    .story {
+        padding: 38px 6%;
+    }
+
+    .story-content p {
+        font-size: 16px;
+    }
+
+    .features {
+        flex-direction: column;
+    }
+
+    .feature-box {
+        min-width: 0;
+        width: 100%;
+    }
+
+    .testimonial-image,
+    .about_Banner img,
+    .about_video video {
+        height: 280px;
+    }
+
+    .review-box {
+        padding: 21px;
+    }
+
+    .review-text {
+        font-size: 16px;
+    }
+
+    .card,
+    .menu_img {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+    .menu_img {
+        grid-template-columns: 1fr;
+    }
+
+    .info-box,
+    .contact-right {
+        padding: 22px;
+    }
+
+    .info-box h2 {
+        font-size: 26px;
+    }
+
+    .contact-right h1 {
+        font-size: 36px;
+    }
+
+    input,
+    textarea {
+        padding: 14px;
+        font-size: 16px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+}
